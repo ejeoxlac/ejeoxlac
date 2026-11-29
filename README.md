@@ -75,6 +75,10 @@
 
 <sub>Una selección de lo que he construido. El resto está en <a href="https://ejeoxlac.dev" target="_blank">ejeoxlac.dev</a>.</sub>
 
+### 🌐 Públicos
+
+<sub>Código o demo disponibles para ver y clonar.</sub>
+
 </div>
 
 <table width="100%" border="0">
@@ -112,6 +116,41 @@
       <h3><a href="https://github.com/Ejeoxlac/Web_Informativa" target="_blank">UPTZ Web</a></h3>
       Sitio institucional de la UPTZ: identidad, carreras, noticias, autoridades y cobertura territorial.<br/>
       <sub>Next.js • React • TypeScript • Tailwind CSS</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+### 🔒 Privados
+
+<sub>Código cerrado por uso institucional o datos sensibles. Los detallo en el portafolio.</sub>
+
+</div>
+
+<table width="100%" border="0">
+  <tr>
+    <td valign="top" width="50%">
+      <h3>GRAU-UPTZ</h3>
+      Gestión académica universitaria: notas, planes de estudio, registro de estudiantes y matrícula automática.<br/>
+      <sub>Next.js • NestJS • Prisma • PostgreSQL</sub>
+    </td>
+    <td valign="top" width="50%">
+      <h3>SIGUM</h3>
+      Registro de camiones de agua por parroquia, con dashboard, ficha por unidad y descarga de código QR.<br/>
+      <sub>Next.js • Material UI • Recharts • NestJS</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>SCCSC</h3>
+      Seguimiento de necesidades comunitarias en Cabimas, con roles (Alcalde, Coordinador, etc.). Pausado.<br/>
+      <sub>Next.js • Material UI • TypeScript • NestJS</sub>
+    </td>
+    <td valign="top" width="50%">
+      <h3>PIRC</h3>
+      Registro civil de nacimientos, defunciones y reconocimientos, con actas en PDF. Pausado.<br/>
+      <sub>Laravel • PHP • Livewire • Jetstream</sub>
     </td>
   </tr>
 </table>
