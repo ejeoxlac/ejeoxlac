@@ -77,45 +77,83 @@
 
 ### 🌐 Públicos
 
-<sub>Código o demo disponibles para ver y clonar.</sub>
+<sub>Sitios y repositorios disponibles para ver y clonar.</sub>
 
 </div>
 
-<table width="100%" border="0">
+<table border="0" width="100%">
   <tr>
-    <td valign="top" width="50%">
-      <h3><a href="https://ejeoxlac.dev" target="_blank">Ejeoxlac</a></h3>
+    <td align="left" width="50%" valign="top">
+      <b>🌐 Ejeoxlac</b><br/>
       Sitio personal con blog y directorio de recursos sobre tecnología, con estilo Technical Noir.<br/>
-      <sub>Astro • Tailwind CSS • TypeScript • Markdown</sub>
+      <br/>
+      <code>Astro</code> • <code>Tailwind CSS</code> • <code>TypeScript</code> • <code>Markdown</code>
+      <br/><br/>
+      <a href="https://ejeoxlac.dev" target="_blank">
+        <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
+      </a>
     </td>
-    <td valign="top" width="50%">
-      <h3><a href="https://worldgeojson.ejeoxlac.dev/" target="_blank">WorldGeoJSON</a></h3>
+    <td align="left" width="50%" valign="top">
+      <b>🗺️ WorldGeoJSON</b><br/>
       Visor de mapas que lee GeoJSON por país, con filtros de jerarquía administrativa, sin copiar los datos al proyecto.<br/>
-      <sub>Vite • MapLibre GL • JavaScript • OpenStreetMap</sub>
+      <br/>
+      <code>Vite</code> • <code>MapLibre GL</code> • <code>JavaScript</code> • <code>OpenStreetMap</code>
+      <br/><br/>
+      <a href="https://worldgeojson.ejeoxlac.dev/" target="_blank">
+        <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
+      </a>
+      &nbsp;
+      <a href="https://github.com/Ejeoxlac/WorldGeoJSON" target="_blank">
+        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td valign="top" width="50%">
-      <h3><a href="https://github.com/Ejeoxlac/VenGeoJSON" target="_blank">VenGeoJSON</a></h3>
+    <td align="left" width="50%" valign="top">
+      <b>🇻🇪 VenGeoJSON</b><br/>
       Capas geográficas de Venezuela en GeoJSON: estados, 335 municipios, 1134 parroquias, ciudades y red vial.<br/>
-      <sub>GeoJSON • JavaScript • Node.js • pnpm</sub>
+      <br/>
+      <code>GeoJSON</code> • <code>JavaScript</code> • <code>Node.js</code> • <code>pnpm</code>
+      <br/><br/>
+      <a href="https://github.com/Ejeoxlac/VenGeoJSON" target="_blank">
+        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
     </td>
-    <td valign="top" width="50%">
-      <h3><a href="https://micabimas.vercel.app" target="_blank">MIC</a></h3>
+    <td align="left" width="50%" valign="top">
+      <b>📍 MIC</b><br/>
       Mapa interactivo de entidades públicas de Cabimas (salud, seguridad, bomberos y gobierno), con filtros y marcadores.<br/>
-      <sub>Next.js • React • Leaflet</sub>
+      <br/>
+      <code>Next.js</code> • <code>React</code> • <code>Leaflet</code>
+      <br/><br/>
+      <a href="https://micabimas.vercel.app" target="_blank">
+        <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
+      </a>
+      &nbsp;
+      <a href="https://github.com/Ejeoxlac/MIC" target="_blank">
+        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td valign="top" width="50%">
-      <h3><a href="https://github.com/Ejeoxlac/SIEI" target="_blank">SIEI</a></h3>
+    <td align="left" width="50%" valign="top">
+      <b>📦 SIEI</b><br/>
       Gestión de bienes muebles por departamento, con seguimiento de activos asignados por área.<br/>
-      <sub>Python • MySQL • Pandas • Matplotlib</sub>
+      <br/>
+      <code>Python</code> • <code>MySQL</code> • <code>Pandas</code> • <code>Matplotlib</code>
+      <br/><br/>
+      <a href="https://github.com/Ejeoxlac/SIEI" target="_blank">
+        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
     </td>
-    <td valign="top" width="50%">
-      <h3><a href="https://github.com/Ejeoxlac/Web_Informativa" target="_blank">UPTZ Web</a></h3>
+    <td align="left" width="50%" valign="top">
+      <b>🏛️ UPTZ Web</b><br/>
       Sitio institucional de la UPTZ: identidad, carreras, noticias, autoridades y cobertura territorial.<br/>
-      <sub>Next.js • React • TypeScript • Tailwind CSS</sub>
+      <br/>
+      <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
+      <br/><br/>
+      <a href="https://uptzulia.edu.ve" target="_blank">
+        <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
+      </a>
     </td>
   </tr>
 </table>
@@ -128,29 +166,41 @@
 
 </div>
 
-<table width="100%" border="0">
+<table border="0" width="100%">
   <tr>
-    <td valign="top" width="50%">
-      <h3>GRAU-UPTZ</h3>
+    <td align="left" width="50%" valign="top">
+      <b>🎓 GRAU-UPTZ</b><br/>
       Gestión académica universitaria: notas, planes de estudio, registro de estudiantes y matrícula automática.<br/>
-      <sub>Next.js • NestJS • Prisma • PostgreSQL</sub>
+      <br/>
+      <code>Next.js</code> • <code>NestJS</code> • <code>Prisma</code> • <code>PostgreSQL</code>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
-    <td valign="top" width="50%">
-      <h3>SIGUM</h3>
+    <td align="left" width="50%" valign="top">
+      <b>🚚 SIGUM</b><br/>
       Registro de camiones de agua por parroquia, con dashboard, ficha por unidad y descarga de código QR.<br/>
-      <sub>Next.js • Material UI • Recharts • NestJS</sub>
+      <br/>
+      <code>Next.js</code> • <code>Material UI</code> • <code>Recharts</code> • <code>NestJS</code>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
   </tr>
   <tr>
-    <td valign="top" width="50%">
-      <h3>SCCSC</h3>
+    <td align="left" width="50%" valign="top">
+      <b>🏘️ SCCSC</b><br/>
       Seguimiento de necesidades comunitarias en Cabimas, con roles (Alcalde, Coordinador, etc.). Pausado.<br/>
-      <sub>Next.js • Material UI • TypeScript • NestJS</sub>
+      <br/>
+      <code>Next.js</code> • <code>Material UI</code> • <code>TypeScript</code> • <code>NestJS</code>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
-    <td valign="top" width="50%">
-      <h3>PIRC</h3>
+    <td align="left" width="50%" valign="top">
+      <b>📜 PIRC</b><br/>
       Registro civil de nacimientos, defunciones y reconocimientos, con actas en PDF. Pausado.<br/>
-      <sub>Laravel • PHP • Livewire • Jetstream</sub>
+      <br/>
+      <code>Laravel</code> • <code>PHP</code> • <code>Livewire</code> • <code>Jetstream</code>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
   </tr>
 </table>
