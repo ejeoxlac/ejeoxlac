@@ -225,6 +225,10 @@
         <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
       </a>
       &nbsp;
+      <a href="https://github.com/Ejeoxlac/Obsidian--ITS-Theme" target="_blank">
+        <img src="https://img.shields.io/badge/Fork-Mi%20fork-6b7280?style=flat-square&logo=github&logoColor=white" alt="Fork" />
+      </a>
+      &nbsp;
       <a href="https://github.com/SlRvb/Obsidian--ITS-Theme/pull/258" target="_blank">
         <img src="https://img.shields.io/badge/PR-Contribución-D2F000?style=flat-square&logo=github&logoColor=black" alt="Pull request" />
       </a>
@@ -237,6 +241,10 @@
       <br/><br/>
       <a href="https://github.com/codeonyx-dev/registro_medico" target="_blank">
         <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
+      &nbsp;
+      <a href="https://github.com/Ejeoxlac/registro_medico" target="_blank">
+        <img src="https://img.shields.io/badge/Fork-Mi%20fork-6b7280?style=flat-square&logo=github&logoColor=white" alt="Fork" />
       </a>
     </td>
   </tr>
