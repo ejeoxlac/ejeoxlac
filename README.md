@@ -71,6 +71,53 @@
 
 <div align="center">
 
+# 🚀 Proyectos personales
+
+<sub>Una selección de lo que he construido. El resto está en <a href="https://ejeoxlac.dev" target="_blank">ejeoxlac.dev</a>.</sub>
+
+</div>
+
+<table width="100%" border="0">
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://ejeoxlac.dev" target="_blank">Ejeoxlac</a></h3>
+      Sitio personal con blog y directorio de recursos sobre tecnología, con estilo Technical Noir.<br/>
+      <sub>Astro • Tailwind CSS • TypeScript • Markdown</sub>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://worldgeojson.ejeoxlac.dev/" target="_blank">WorldGeoJSON</a></h3>
+      Visor de mapas que lee GeoJSON por país, con filtros de jerarquía administrativa, sin copiar los datos al proyecto.<br/>
+      <sub>Vite • MapLibre GL • JavaScript • OpenStreetMap</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/Ejeoxlac/VenGeoJSON" target="_blank">VenGeoJSON</a></h3>
+      Capas geográficas de Venezuela en GeoJSON: estados, 335 municipios, 1134 parroquias, ciudades y red vial.<br/>
+      <sub>GeoJSON • JavaScript • Node.js • pnpm</sub>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://micabimas.vercel.app" target="_blank">MIC</a></h3>
+      Mapa interactivo de entidades públicas de Cabimas (salud, seguridad, bomberos y gobierno), con filtros y marcadores.<br/>
+      <sub>Next.js • React • Leaflet</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/Ejeoxlac/SIEI" target="_blank">SIEI</a></h3>
+      Gestión de bienes muebles por departamento, con seguimiento de activos asignados por área.<br/>
+      <sub>Python • MySQL • Pandas • Matplotlib</sub>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/Ejeoxlac/Web_Informativa" target="_blank">UPTZ Web</a></h3>
+      Sitio institucional de la UPTZ: identidad, carreras, noticias, autoridades y cobertura territorial.<br/>
+      <sub>Next.js • React • TypeScript • Tailwind CSS</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
 # <img src="./estadisticas-icono.svg" width="36" height="36" alt="" /> Estadísticas de GitHub
 
 <br/>
