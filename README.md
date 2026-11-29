@@ -75,20 +75,13 @@
 
 <br/>
 
-<table align="center" border="0" cellspacing="8" cellpadding="0">
-  <tr>
-    <td align="center" valign="middle">
-      <img width="467" height="195" src="https://github-readme-stats.vercel.app/api?username=ejeoxlac&show_icons=true&hide_border=true&bg_color=0B0D04&title_color=D2F000&icon_color=D2F000&text_color=D2F000&ring_color=D2F000&include_all_commits=true&count_private=true&locale=es&card_width=467" alt="Estadísticas de GitHub de ejeoxlac" />
-    </td>
-    <td align="center" valign="middle">
-      <img width="467" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejeoxlac&layout=compact&hide_border=true&bg_color=0B0D04&title_color=D2F000&text_color=D2F000&locale=es&card_width=467" alt="Lenguajes más usados" />
-    </td>
-  </tr>
-</table>
+<img height="195" src="https://github-readme-stats.vercel.app/api?username=ejeoxlac&show_icons=true&hide_border=true&bg_color=0B0D04&title_color=D2F000&icon_color=D2F000&text_color=D2F000&ring_color=D2F000&include_all_commits=true&count_private=true&locale=es&card_width=467" alt="Estadísticas de GitHub de ejeoxlac" />
+&nbsp;
+<img height="195" src="https://streak-stats.demolab.com?user=ejeoxlac&hide_border=true&background=0B0D04&ring=D2F000&fire=D2F000&currStreakNum=D2F000&sideNums=D2F000&currStreakLabel=D2F000&sideLabels=D2F000&dates=D2F000&stroke=D2F000&date_format=j%20M%5B%20Y%5D&locale=es" alt="Racha de GitHub" />
 
-<br/>
+<br/><br/>
 
-[![Racha de GitHub](https://streak-stats.demolab.com?user=ejeoxlac&hide_border=true&background=0B0D04&ring=D2F000&fire=D2F000&currStreakNum=D2F000&sideNums=D2F000&currStreakLabel=D2F000&sideLabels=D2F000&dates=D2F000&stroke=D2F000&date_format=j%20M%5B%20Y%5D&locale=es)](https://git.io/streak-stats)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejeoxlac&layout=compact&hide_border=true&bg_color=0B0D04&title_color=D2F000&text_color=D2F000&locale=es&card_width=970" alt="Lenguajes más usados" />
 
 </div>
 
