@@ -207,6 +207,47 @@
 
 <div align="center">
 
+# 👥 Equipo UDs89
+
+<sub>Desarrollos con <strong>UDs89</strong> (Unity Developer speed 89). Más en el <a href="https://unity-developer-speed-89.github.io/UDs89-Portafolio/" target="_blank">portafolio del equipo</a> y en <a href="https://github.com/Unity-Developer-speed-89" target="_blank">GitHub</a>.</sub>
+
+</div>
+
+<table border="0" width="100%">
+  <tr>
+    <td align="left" width="50%" valign="top">
+      <b>🌐 UDs89 Portafolio</b><br/>
+      Sitio del equipo: presentación, stack tecnológico, proyectos e integrantes. Exportado como sitio estático en GitHub Pages.<br/>
+      <br/>
+      <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
+      <br/><br/>
+      <a href="https://unity-developer-speed-89.github.io/UDs89-Portafolio/" target="_blank">
+        <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
+      </a>
+      &nbsp;
+      <a href="https://github.com/Unity-Developer-speed-89/UDs89-Portafolio" target="_blank">
+        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
+    </td>
+    <td align="left" width="50%" valign="top">
+      <b>🧒 SOS Infancia Venezuela</b><br/>
+      Plataforma para reportar, buscar y compartir información sobre niños; orientada a la reunificación familiar y a canales de ayuda inmediata.<br/>
+      <br/>
+      <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>MapLibre GL</code>
+      <br/><br/>
+      <a href="https://sos-infancia-ve.vercel.app" target="_blank">
+        <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
+      </a>
+      &nbsp;
+      <a href="https://github.com/Unity-Developer-speed-89/SOSInfanciaVE" target="_blank">
+        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
 # 🤝 Colaboraciones
 
 <sub>Proyectos de terceros en los que he aportado código o correcciones.</sub>
