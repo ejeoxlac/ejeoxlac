@@ -71,12 +71,20 @@
 
 <div align="center">
 
-# <img src="./statistics.gif" width="50" alt="" /> Estadísticas de GitHub
+# <img src="./estadisticas-icono.svg" width="36" height="36" alt="" /> Estadísticas de GitHub
 
 <br/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ejeoxlac&show_icons=true&hide_border=true&bg_color=0B0D04&title_color=D2F000&icon_color=D2F000&text_color=D2F000&ring_color=D2F000&include_all_commits=true&count_private=true&locale=es" alt="Estadísticas de GitHub de ejeoxlac" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejeoxlac&layout=compact&hide_border=true&bg_color=0B0D04&title_color=D2F000&text_color=D2F000&locale=es" alt="Lenguajes más usados" />
+<table align="center" border="0" cellspacing="8" cellpadding="0">
+  <tr>
+    <td align="center" valign="middle">
+      <img width="467" height="195" src="https://github-readme-stats.vercel.app/api?username=ejeoxlac&show_icons=true&hide_border=true&bg_color=0B0D04&title_color=D2F000&icon_color=D2F000&text_color=D2F000&ring_color=D2F000&include_all_commits=true&count_private=true&locale=es&card_width=467" alt="Estadísticas de GitHub de ejeoxlac" />
+    </td>
+    <td align="center" valign="middle">
+      <img width="467" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejeoxlac&layout=compact&hide_border=true&bg_color=0B0D04&title_color=D2F000&text_color=D2F000&locale=es&card_width=467" alt="Lenguajes más usados" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
