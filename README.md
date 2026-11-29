@@ -75,19 +75,16 @@
 
 <br/>
 
-<p align="center">
-  <img width="430" height="195" src="https://github-readme-stats.vercel.app/api?username=ejeoxlac&show_icons=true&hide_border=true&bg_color=0B0D04&title_color=D2F000&icon_color=D2F000&text_color=D2F000&ring_color=D2F000&include_all_commits=true&count_private=true&locale=es&card_width=430" alt="Estadísticas de GitHub de ejeoxlac" />&nbsp;<img width="430" height="195" src="https://streak-stats.demolab.com?user=ejeoxlac&hide_border=true&background=0B0D04&ring=D2F000&fire=D2F000&currStreakNum=D2F000&sideNums=D2F000&currStreakLabel=D2F000&sideLabels=D2F000&dates=D2F000&stroke=D2F000&date_format=j%20M%5B%20Y%5D&locale=es&card_width=430" alt="Racha de GitHub" />
-</p>
+<img align="left" width="48%" src="https://github-readme-stats.vercel.app/api?username=ejeoxlac&show_icons=true&hide_border=true&bg_color=0B0D04&title_color=D2F000&icon_color=D2F000&text_color=D2F000&ring_color=D2F000&include_all_commits=true&count_private=true&locale=es" alt="Estadísticas de GitHub de ejeoxlac" /><img align="right" width="48%" src="https://streak-stats.demolab.com?user=ejeoxlac&hide_border=true&background=0B0D04&ring=D2F000&fire=D2F000&currStreakNum=D2F000&sideNums=D2F000&currStreakLabel=D2F000&sideLabels=D2F000&dates=D2F000&stroke=D2F000&date_format=j%20M%5B%20Y%5D&locale=es" alt="Racha de GitHub" />
 
+<br clear="both"/>
 <br/>
 
-<img width="860" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejeoxlac&layout=compact&hide_border=true&bg_color=0B0D04&title_color=D2F000&text_color=D2F000&locale=es&card_width=860" alt="Lenguajes más usados" />
+<img width="96%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejeoxlac&layout=compact&hide_border=true&bg_color=0B0D04&title_color=D2F000&text_color=D2F000&locale=es&card_width=860" alt="Lenguajes más usados" />
 
 </div>
 
-<br/>
-
-<p align="center"><img src="./separador.svg" width="100%" height="1" alt="" /></p>
+---
 
 <div align="center">
 
