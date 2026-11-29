@@ -207,6 +207,43 @@
 
 <div align="center">
 
+# 🤝 Colaboraciones
+
+<sub>Proyectos de terceros en los que he aportado código o correcciones.</sub>
+
+</div>
+
+<table border="0" width="100%">
+  <tr>
+    <td align="left" width="50%" valign="top">
+      <b>📝 ITS Theme (Obsidian)</b><br/>
+      Tema visual para Obsidian. Corregí el interlineado de títulos en tarjetas de Canvas, que se solapaban al alejar el zoom.<br/>
+      <br/>
+      <code>CSS</code> • <code>SCSS</code> • <code>Obsidian</code>
+      <br/><br/>
+      <a href="https://github.com/SlRvb/Obsidian--ITS-Theme" target="_blank">
+        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
+      &nbsp;
+      <a href="https://github.com/SlRvb/Obsidian--ITS-Theme/pull/258" target="_blank">
+        <img src="https://img.shields.io/badge/PR-Contribución-D2F000?style=flat-square&logo=github&logoColor=black" alt="Pull request" />
+      </a>
+    </td>
+    <td align="left" width="50%" valign="top">
+      <b>🏥 Registro médico</b><br/>
+      Proyecto universitario para gestionar los registros de un ambulatorio local. Colaboré en el desarrollo del sistema.<br/>
+      <br/>
+      <code>Java</code> • <code>MySQL</code>
+      <br/><br/>
+      <a href="https://github.com/codeonyx-dev/registro_medico" target="_blank">
+        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
 # <img src="./estadisticas-icono.svg" width="36" height="36" alt="" /> Estadísticas de GitHub
 
 <br/>
