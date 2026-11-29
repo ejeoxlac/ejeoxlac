@@ -2,7 +2,7 @@
 
 <img src="./e_icono.svg" alt="Logo personal de Ejeoxlac" width="180" />
 
-# 💫 About Me:
+# 💫 Sobre mí:
 
 </div>
 
@@ -10,21 +10,21 @@
 
 <div align="center">
 
-<h1>🛠️ My Tech Arsenal</h1>
+<h1>🛠️ Mi arsenal tecnológico</h1>
 
-<table align="center" width="100%" cellpadding="16" cellspacing="0" style="display: table; width: 100%; min-width: 100%; table-layout: fixed;">
+<table align="center" width="100%" border="1" cellpadding="16" cellspacing="0" style="display: table; width: 100%; min-width: 100%; table-layout: fixed; border-collapse: collapse;">
   <tr>
     <td align="center" width="50%" valign="top">
       <img src="./table-spacer.svg" width="360" height="1" alt="" />
-      <h4>💻 Programming Languages</h4>
-      <img src="https://skillicons.dev/icons?i=python,cs,java,js&theme=dark&perline=8" alt="Programming Languages" />
+      <h4>💻 Lenguajes de programación</h4>
+      <img src="https://skillicons.dev/icons?i=python,cs,java,js&theme=dark&perline=8" alt="Lenguajes de programación" />
       <br/><br/>
       <sub>Python • C# • Java • JavaScript</sub>
     </td>
     <td align="center" width="50%" valign="top">
       <img src="./table-spacer.svg" width="360" height="1" alt="" />
-      <h4>🌐 Web Development</h4>
-      <img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark&perline=8" alt="Web Development" />
+      <h4>🌐 Desarrollo web</h4>
+      <img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark&perline=8" alt="Desarrollo web" />
       <br/><br/>
       <sub>HTML5 • CSS3 • JavaScript • Tailwind CSS</sub>
     </td>
@@ -32,7 +32,7 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <img src="./table-spacer.svg" width="360" height="1" alt="" />
-      <h4>💾 Databases &amp; Documentation</h4>
+      <h4>💾 Bases de datos y documentación</h4>
       <img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres,md&theme=dark&perline=8" alt="SQLite, MySQL, PostgreSQL and Markdown" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="Microsoft SQL Server" />
       <br/><br/>
@@ -40,7 +40,7 @@
     </td>
     <td align="center" width="50%" valign="top">
       <img src="./table-spacer.svg" width="360" height="1" alt="" />
-      <h4>🎨 Design &amp; 3D Modeling</h4>
+      <h4>🎨 Diseño y modelado 3D</h4>
       <img src="https://skillicons.dev/icons?i=blender&theme=dark&perline=8" alt="Blender" />
       <img src="https://cdn.simpleicons.org/krita/EEF37B" width="48" height="48" alt="Krita" />
       <br/><br/>
@@ -49,15 +49,15 @@
   </tr>
   <tr>
     <td align="center" colspan="2" valign="top">
-      <h4>🖥️ Operating Systems</h4>
-      <img src="https://skillicons.dev/icons?i=windows,linux&theme=dark&perline=8" alt="Operating Systems" />
+      <h4>🖥️ Sistemas operativos</h4>
+      <img src="https://skillicons.dev/icons?i=windows,linux&theme=dark&perline=8" alt="Sistemas operativos" />
       <br/><br/>
       <sub>Windows • Linux</sub>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" valign="top">
-      <h4>🛠️ Tools &amp; DevOps</h4>
+      <h4>🛠️ Herramientas y DevOps</h4>
       <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,pnpm,vercel&theme=dark&perline=8" alt="Git, GitHub, VS Code, NPM, PNPM and Vercel" />
       <img src="./coolify.svg" width="48" height="48" alt="Coolify" />
       <img src="./cursor.svg" width="48" height="48" alt="Cursor" />
@@ -71,8 +71,16 @@
 
 <div align="center">
 
-# <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width = 50px>  </picture> Github Stats
-[![GitHub Streak](https://streak-stats.demolab.com?user=ejeoxlac&theme=yeblu&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+# <img src="./statistics.gif" width="50" alt="" /> Estadísticas de GitHub
+
+<br/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ejeoxlac&show_icons=true&hide_border=true&bg_color=0B0D04&title_color=D2F000&icon_color=D2F000&text_color=D2F000&ring_color=D2F000&include_all_commits=true&count_private=true&locale=es" alt="Estadísticas de GitHub de ejeoxlac" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejeoxlac&layout=compact&hide_border=true&bg_color=0B0D04&title_color=D2F000&text_color=D2F000&locale=es" alt="Lenguajes más usados" />
+
+<br/>
+
+[![Racha de GitHub](https://streak-stats.demolab.com?user=ejeoxlac&hide_border=true&background=0B0D04&ring=D2F000&fire=D2F000&currStreakNum=D2F000&sideNums=D2F000&currStreakLabel=D2F000&sideLabels=D2F000&dates=D2F000&stroke=D2F000&date_format=j%20M%5B%20Y%5D&locale=es)](https://git.io/streak-stats)
 
 </div>
 
@@ -80,7 +88,19 @@
 
 <div align="center">
 
-### GitHub Achievements
+# 🏙️ La ciudad que construí este año
+
+<img src="./profile-3d-contrib/profile-city.svg" alt="Ciudad 3D de contribuciones de GitHub de ejeoxlac" width="100%" />
+
+<sub>Cada edificio es un día; más alto significa más contribuciones.</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+### Logros de GitHub
 <br/>
 
 <table border="0">
@@ -88,12 +108,12 @@
     <td align="center" width="50%">
       <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="80" alt="Quickdraw" /><br/>
       <b>Quickdraw</b><br/>
-      <sub>Closed within 5 minutes</sub>
+      <sub>Cerrado en menos de 5 minutos</sub>
     </td>
     <td align="center" width="50%">
       <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="80" alt="Pull Shark" /><br/>
       <b>Pull Shark</b><br/>
-      <sub>Merged pull requests</sub>
+      <sub>Pull requests fusionados</sub>
     </td>
   </tr>
 </table>
@@ -104,13 +124,13 @@
 
 <div align="center">
 
-## 📡 Authenticated Comms &amp; Contact Deck
+## 📡 Plataforma de comunicaciones y contactos autenticadas
 
 <br/>
 
 <p align="center">
   <a href="https://ejeoxlac.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-00ff9d?style=for-the-badge&logo=vercel&logoColor=black&labelColor=020617" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-D2F000?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0B0D04" alt="Portfolio" />
   </a>
   &nbsp;
   <a href="https://linkedin.com/in/ejeoxlac" target="_blank">
