@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="./e_icono.svg" width="36" height="36" alt="" /> Sobre mí:
+# <img src="./e_icono.svg" width="36" height="36" alt="" style="vertical-align:middle;" /> Sobre mí:
 
 </div>
 
@@ -83,18 +83,14 @@
   <tr>
     <td align="left" width="50%" valign="top">
       <b>🌐 Ejeoxlac</b><br/>
-      Sitio personal con blog y directorio de recursos sobre tecnología, con estilo Technical Noir.
-    </td>
-    <td align="left" width="50%" valign="top">
-      <b>🗺️ WorldGeoJSON</b><br/>
-      Visor de mapas que lee GeoJSON por país, con filtros de jerarquía administrativa, sin copiar los datos al proyecto.
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
+      Sitio personal con blog y directorio de recursos sobre tecnología, con estilo Technical Noir.<br/>
+      <br/>
       <code>Astro</code> • <code>Tailwind CSS</code> • <code>TypeScript</code> • <code>Markdown</code>
     </td>
     <td align="left" width="50%" valign="top">
+      <b>🗺️ WorldGeoJSON</b><br/>
+      Visor de mapas que lee GeoJSON por país, con filtros de jerarquía administrativa, sin copiar los datos al proyecto.<br/>
+      <br/>
       <code>Vite</code> • <code>MapLibre GL</code> • <code>JavaScript</code> • <code>OpenStreetMap</code>
     </td>
   </tr>
@@ -119,18 +115,14 @@
   <tr>
     <td align="left" width="50%" valign="top">
       <b>🇻🇪 VenGeoJSON</b><br/>
-      Capas geográficas de Venezuela en GeoJSON: estados, 335 municipios, 1134 parroquias, ciudades y red vial.
-    </td>
-    <td align="left" width="50%" valign="top">
-      <b>📍 MIC</b><br/>
-      Mapa interactivo de entidades públicas de Cabimas (salud, seguridad, bomberos y gobierno), con filtros y marcadores.
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
+      Capas geográficas de Venezuela en GeoJSON: estados, 335 municipios, 1134 parroquias, ciudades y red vial.<br/>
+      <br/>
       <code>GeoJSON</code> • <code>JavaScript</code> • <code>Node.js</code> • <code>pnpm</code>
     </td>
     <td align="left" width="50%" valign="top">
+      <b>📍 MIC</b><br/>
+      Mapa interactivo de entidades públicas de Cabimas (salud, seguridad, bomberos y gobierno), con filtros y marcadores.<br/>
+      <br/>
       <code>Next.js</code> • <code>React</code> • <code>Leaflet</code>
     </td>
   </tr>
@@ -155,11 +147,8 @@
   <tr>
     <td align="left" width="50%" valign="top">
       <b>📦 SIEI</b><br/>
-      Gestión de bienes muebles por departamento, con seguimiento de activos asignados por área.
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
+      Gestión de bienes muebles por departamento, con seguimiento de activos asignados por área.<br/>
+      <br/>
       <code>Python</code> • <code>MySQL</code> • <code>Pandas</code> • <code>Matplotlib</code>
     </td>
   </tr>
@@ -185,18 +174,14 @@
   <tr>
     <td align="left" width="50%" valign="top">
       <b>🎓 GRAU-UPTZ</b><br/>
-      Gestión académica universitaria: notas, planes de estudio, registro de estudiantes y matrícula automática.
-    </td>
-    <td align="left" width="50%" valign="top">
-      <b>🚚 SIGUM</b><br/>
-      Registro de camiones de agua por parroquia, con dashboard, ficha por unidad y descarga de código QR.
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
+      Gestión académica universitaria: notas, planes de estudio, registro de estudiantes y matrícula automática.<br/>
+      <br/>
       <code>Next.js</code> • <code>NestJS</code> • <code>Prisma</code> • <code>PostgreSQL</code>
     </td>
     <td align="left" width="50%" valign="top">
+      <b>🚚 SIGUM</b><br/>
+      Registro de camiones de agua por parroquia, con dashboard, ficha por unidad y descarga de código QR.<br/>
+      <br/>
       <code>Next.js</code> • <code>Material UI</code> • <code>Recharts</code> • <code>NestJS</code>
     </td>
   </tr>
@@ -213,18 +198,14 @@
   <tr>
     <td align="left" width="50%" valign="top">
       <b>🏘️ SCCSC</b><br/>
-      Seguimiento de necesidades comunitarias en Cabimas, con roles (Alcalde, Coordinador, etc.). Pausado.
-    </td>
-    <td align="left" width="50%" valign="top">
-      <b>📜 PIRC</b><br/>
-      Registro civil de nacimientos, defunciones y reconocimientos, con actas en PDF. Pausado.
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
+      Seguimiento de necesidades comunitarias en Cabimas, con roles (Alcalde, Coordinador, etc.). Pausado.<br/>
+      <br/>
       <code>Next.js</code> • <code>Material UI</code> • <code>TypeScript</code> • <code>NestJS</code>
     </td>
     <td align="left" width="50%" valign="top">
+      <b>📜 PIRC</b><br/>
+      Registro civil de nacimientos, defunciones y reconocimientos, con actas en PDF. Pausado.<br/>
+      <br/>
       <code>Laravel</code> • <code>PHP</code> • <code>Livewire</code> • <code>Jetstream</code>
     </td>
   </tr>
@@ -256,18 +237,14 @@
   <tr>
     <td align="left" width="50%" valign="top">
       <b>🌐 UDs89 Portafolio</b><br/>
-      Sitio del equipo: presentación, stack tecnológico, proyectos e integrantes. Exportado como sitio estático en GitHub Pages.
-    </td>
-    <td align="left" width="50%" valign="top">
-      <b>🧒 SOS Infancia Venezuela</b><br/>
-      Plataforma para reportar, buscar y compartir información sobre niños; orientada a la reunificación familiar y a canales de ayuda inmediata. El despliegue es solo un <strong>modelo de referencia</strong>; no se usó en producción.
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
+      Sitio del equipo: presentación, stack tecnológico, proyectos e integrantes. Exportado como sitio estático en GitHub Pages.<br/>
+      <br/>
       <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
     </td>
     <td align="left" width="50%" valign="top">
+      <b>🧒 SOS Infancia Venezuela</b><br/>
+      Plataforma para reportar, buscar y compartir información sobre niños; orientada a la reunificación familiar y a canales de ayuda inmediata. El despliegue es solo un <strong>modelo de referencia</strong>; no se usó en producción.<br/>
+      <br/>
       <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>MapLibre GL</code>
     </td>
   </tr>
@@ -307,11 +284,8 @@
   <tr>
     <td align="left" width="50%" valign="top">
       <b>🏛️ UPTZ Web</b><br/>
-      Sitio institucional de la UPTZ: identidad, carreras, noticias, autoridades y cobertura territorial. El código está en un repo privado del equipo, pero el sitio en producción es público.
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
+      Sitio institucional de la UPTZ: identidad, carreras, noticias, autoridades y cobertura territorial. El código está en un repo privado del equipo, pero el sitio en producción es público.<br/>
+      <br/>
       <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
     </td>
   </tr>
@@ -339,18 +313,14 @@
   <tr>
     <td align="left" width="50%" valign="top">
       <b>📝 ITS Theme (Obsidian)</b><br/>
-      Tema visual para Obsidian. Corregí el interlineado de títulos en tarjetas de Canvas, que se solapaban al alejar el zoom.
-    </td>
-    <td align="left" width="50%" valign="top">
-      <b>🏥 Registro médico</b><br/>
-      Proyecto universitario para gestionar los registros de un ambulatorio local. Colaboré en el desarrollo del sistema.
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
+      Tema visual para Obsidian. Corregí el interlineado de títulos en tarjetas de Canvas, que se solapaban al alejar el zoom.<br/>
+      <br/>
       <code>CSS</code> • <code>SCSS</code> • <code>Obsidian</code>
     </td>
     <td align="left" width="50%" valign="top">
+      <b>🏥 Registro médico</b><br/>
+      Proyecto universitario para gestionar los registros de un ambulatorio local. Colaboré en el desarrollo del sistema.<br/>
+      <br/>
       <code>Java</code> • <code>MySQL</code>
     </td>
   </tr>
