@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./e_icono.svg" alt="Logo personal de Ejeoxlac" width="180" />
-
-# 💫 Sobre mí:
+# <img src="./e_icono.svg" width="36" height="36" alt="" /> Sobre mí:
 
 </div>
 
