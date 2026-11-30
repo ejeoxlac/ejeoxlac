@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="./e_icono.svg" width="32" height="32" align="absmiddle" alt="" />&nbsp;Sobre mí:</h1>
+<h1><img src="./e_icono.svg" width="40" height="40" align="absmiddle" alt="" />&nbsp;Sobre mí:</h1>
 
 </div>
 
