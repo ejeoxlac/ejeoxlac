@@ -88,16 +88,22 @@
       Sitio personal con blog y directorio de recursos sobre tecnología, con estilo Technical Noir.<br/>
       <br/>
       <code>Astro</code> • <code>Tailwind CSS</code> • <code>TypeScript</code> • <code>Markdown</code>
-      <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
-      <a href="https://ejeoxlac.dev" target="_blank">
-        <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
-      </a>
     </td>
     <td align="left" width="50%" valign="top">
       <b>🗺️ WorldGeoJSON</b><br/>
       Visor de mapas que lee GeoJSON por país, con filtros de jerarquía administrativa, sin copiar los datos al proyecto.<br/>
       <br/>
       <code>Vite</code> • <code>MapLibre GL</code> • <code>JavaScript</code> • <code>OpenStreetMap</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" width="50%" valign="top">
+      <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
+      <a href="https://ejeoxlac.dev" target="_blank">
+        <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
+      </a>
+    </td>
+    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://worldgeojson.ejeoxlac.dev/" target="_blank">
         <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
@@ -114,16 +120,22 @@
       Capas geográficas de Venezuela en GeoJSON: estados, 335 municipios, 1134 parroquias, ciudades y red vial.<br/>
       <br/>
       <code>GeoJSON</code> • <code>JavaScript</code> • <code>Node.js</code> • <code>pnpm</code>
-      <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
-      <a href="https://github.com/Ejeoxlac/VenGeoJSON" target="_blank">
-        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
-      </a>
     </td>
     <td align="left" width="50%" valign="top">
       <b>📍 MIC</b><br/>
       Mapa interactivo de entidades públicas de Cabimas (salud, seguridad, bomberos y gobierno), con filtros y marcadores.<br/>
       <br/>
       <code>Next.js</code> • <code>React</code> • <code>Leaflet</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" width="50%" valign="top">
+      <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
+      <a href="https://github.com/Ejeoxlac/VenGeoJSON" target="_blank">
+        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
+      </a>
+    </td>
+    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://micabimas.vercel.app" target="_blank">
         <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
@@ -163,14 +175,20 @@
       Gestión académica universitaria: notas, planes de estudio, registro de estudiantes y matrícula automática.<br/>
       <br/>
       <code>Next.js</code> • <code>NestJS</code> • <code>Prisma</code> • <code>PostgreSQL</code>
-      <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
-      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
     <td align="left" width="50%" valign="top">
       <b>🚚 SIGUM</b><br/>
       Registro de camiones de agua por parroquia, con dashboard, ficha por unidad y descarga de código QR.<br/>
       <br/>
       <code>Next.js</code> • <code>Material UI</code> • <code>Recharts</code> • <code>NestJS</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" width="50%" valign="top">
+      <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
+    </td>
+    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
@@ -181,14 +199,20 @@
       Seguimiento de necesidades comunitarias en Cabimas, con roles (Alcalde, Coordinador, etc.). Pausado.<br/>
       <br/>
       <code>Next.js</code> • <code>Material UI</code> • <code>TypeScript</code> • <code>NestJS</code>
-      <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
-      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
     <td align="left" width="50%" valign="top">
       <b>📜 PIRC</b><br/>
       Registro civil de nacimientos, defunciones y reconocimientos, con actas en PDF. Pausado.<br/>
       <br/>
       <code>Laravel</code> • <code>PHP</code> • <code>Livewire</code> • <code>Jetstream</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" width="50%" valign="top">
+      <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
+    </td>
+    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
@@ -214,6 +238,16 @@
       Sitio del equipo: presentación, stack tecnológico, proyectos e integrantes. Exportado como sitio estático en GitHub Pages.<br/>
       <br/>
       <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
+    </td>
+    <td align="left" width="50%" valign="top">
+      <b>🧒 SOS Infancia Venezuela</b><br/>
+      Plataforma para reportar, buscar y compartir información sobre niños; orientada a la reunificación familiar y a canales de ayuda inmediata. El despliegue es solo un <strong>modelo de referencia</strong>; no se usó en producción.<br/>
+      <br/>
+      <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>MapLibre GL</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://unity-developer-speed-89.github.io/UDs89-Portafolio/" target="_blank">
         <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
@@ -224,10 +258,6 @@
       </a>
     </td>
     <td align="left" width="50%" valign="top">
-      <b>🧒 SOS Infancia Venezuela</b><br/>
-      Plataforma para reportar, buscar y compartir información sobre niños; orientada a la reunificación familiar y a canales de ayuda inmediata. El despliegue es solo un <strong>modelo de referencia</strong>; no se usó en producción.<br/>
-      <br/>
-      <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>MapLibre GL</code>
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://sos-infancia-ve.vercel.app" target="_blank">
         <img src="https://img.shields.io/badge/Demo-Modelo%20de%20referencia-D2F000?style=flat-square" alt="Demo" />
@@ -280,6 +310,16 @@
       Tema visual para Obsidian. Corregí el interlineado de títulos en tarjetas de Canvas, que se solapaban al alejar el zoom.<br/>
       <br/>
       <code>CSS</code> • <code>SCSS</code> • <code>Obsidian</code>
+    </td>
+    <td align="left" width="50%" valign="top">
+      <b>🏥 Registro médico</b><br/>
+      Proyecto universitario para gestionar los registros de un ambulatorio local. Colaboré en el desarrollo del sistema.<br/>
+      <br/>
+      <code>Java</code> • <code>MySQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://github.com/SlRvb/Obsidian--ITS-Theme" target="_blank">
         <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
@@ -294,10 +334,6 @@
       </a>
     </td>
     <td align="left" width="50%" valign="top">
-      <b>🏥 Registro médico</b><br/>
-      Proyecto universitario para gestionar los registros de un ambulatorio local. Colaboré en el desarrollo del sistema.<br/>
-      <br/>
-      <code>Java</code> • <code>MySQL</code>
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://github.com/codeonyx-dev/registro_medico" target="_blank">
         <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
