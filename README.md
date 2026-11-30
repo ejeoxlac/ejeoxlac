@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="./exo_terminal_login.gif" width="100%" alt="Terminal de inicio de Ejeoxlac" />
+
+</div>
+
+<div align="center">
+
 <h1><img src="./e_icono.svg" width="40" height="40" align="absmiddle" alt="" />&nbsp;Sobre mí:</h1>
 
 </div>
@@ -416,6 +422,12 @@
     <img src="https://img.shields.io/badge/GitHub-Follow%20Engineering-ffffff?style=for-the-badge&logo=github&logoColor=black&labelColor=020617" alt="GitHub" />
   </a>
 </p>
+
+</div>
+
+<div align="center">
+
+# <img src="./venezuela-icono.svg" width="44" height="44" align="absmiddle" alt="" /> Un pedacito de país
 
 </div>
 
