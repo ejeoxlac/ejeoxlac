@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="./e_icono.svg" width="36" height="36" alt="" style="vertical-align:middle;" /> Sobre mí:
+<h1><img src="./e_icono.svg" width="32" height="32" align="absmiddle" alt="" />&nbsp;Sobre mí:</h1>
 
 </div>
 
@@ -91,21 +91,15 @@
     </td>
   </tr>
   <tr>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
       <code>Astro</code> • <code>Tailwind CSS</code> • <code>TypeScript</code> • <code>Markdown</code>
-    </td>
-    <td align="left" width="50%" valign="top">
-      <code>Vite</code> • <code>MapLibre GL</code> • <code>JavaScript</code> • <code>OpenStreetMap</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://ejeoxlac.dev" target="_blank">
         <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
       </a>
     </td>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
+      <code>Vite</code> • <code>MapLibre GL</code> • <code>JavaScript</code> • <code>OpenStreetMap</code>
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://worldgeojson.ejeoxlac.dev/" target="_blank">
         <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
@@ -127,21 +121,15 @@
     </td>
   </tr>
   <tr>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
       <code>GeoJSON</code> • <code>JavaScript</code> • <code>Node.js</code> • <code>pnpm</code>
-    </td>
-    <td align="left" width="50%" valign="top">
-      <code>Next.js</code> • <code>React</code> • <code>Leaflet</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://github.com/Ejeoxlac/VenGeoJSON" target="_blank">
         <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
       </a>
     </td>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
+      <code>Next.js</code> • <code>React</code> • <code>Leaflet</code>
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://micabimas.vercel.app" target="_blank">
         <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
@@ -159,12 +147,8 @@
     </td>
   </tr>
   <tr>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
       <code>Python</code> • <code>MySQL</code> • <code>Pandas</code> • <code>Matplotlib</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://github.com/Ejeoxlac/SIEI" target="_blank">
         <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
@@ -193,19 +177,13 @@
     </td>
   </tr>
   <tr>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
       <code>Next.js</code> • <code>NestJS</code> • <code>Prisma</code> • <code>PostgreSQL</code>
-    </td>
-    <td align="left" width="50%" valign="top">
-      <code>Next.js</code> • <code>Material UI</code> • <code>Recharts</code> • <code>NestJS</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
+      <code>Next.js</code> • <code>Material UI</code> • <code>Recharts</code> • <code>NestJS</code>
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
@@ -221,19 +199,13 @@
     </td>
   </tr>
   <tr>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
       <code>Next.js</code> • <code>Material UI</code> • <code>TypeScript</code> • <code>NestJS</code>
-    </td>
-    <td align="left" width="50%" valign="top">
-      <code>Laravel</code> • <code>PHP</code> • <code>Livewire</code> • <code>Jetstream</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
+      <code>Laravel</code> • <code>PHP</code> • <code>Livewire</code> • <code>Jetstream</code>
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
@@ -264,15 +236,8 @@
     </td>
   </tr>
   <tr>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
       <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
-    </td>
-    <td align="left" width="50%" valign="top">
-      <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>MapLibre GL</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://unity-developer-speed-89.github.io/UDs89-Portafolio/" target="_blank">
         <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
@@ -282,7 +247,8 @@
         <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
       </a>
     </td>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
+      <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>MapLibre GL</code>
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://sos-infancia-ve.vercel.app" target="_blank">
         <img src="https://img.shields.io/badge/Demo-Modelo%20de%20referencia-D2F000?style=flat-square" alt="Demo" />
@@ -311,12 +277,8 @@
     </td>
   </tr>
   <tr>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
       <code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://uptzulia.edu.ve" target="_blank">
         <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
@@ -347,15 +309,8 @@
     </td>
   </tr>
   <tr>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
       <code>CSS</code> • <code>SCSS</code> • <code>Obsidian</code>
-    </td>
-    <td align="left" width="50%" valign="top">
-      <code>Java</code> • <code>MySQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://github.com/SlRvb/Obsidian--ITS-Theme" target="_blank">
         <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
@@ -369,7 +324,8 @@
         <img src="https://img.shields.io/badge/PR-Contribución-D2F000?style=flat-square&logo=github&logoColor=black" alt="Pull request" />
       </a>
     </td>
-    <td align="left" width="50%" valign="top">
+    <td align="left" width="50%" valign="bottom">
+      <code>Java</code> • <code>MySQL</code>
       <hr style="border:0;height:1px;background:#30363d;margin:14px 0 10px 0;"/>
       <a href="https://github.com/codeonyx-dev/registro_medico" target="_blank">
         <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Repo" />
