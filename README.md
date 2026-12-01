@@ -1,5 +1,7 @@
 <div align="center">
 
+<br/>
+
 <img src="./exo_terminal_login.gif" width="100%" alt="Terminal de inicio de Ejeoxlac" />
 
 <br/>
