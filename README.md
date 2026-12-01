@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./exo_terminal_login.gif" width="90%" alt="Terminal de inicio de Ejeoxlac" />
+<img src="./exo_terminal_login.gif" width="100%" alt="Terminal de inicio de Ejeoxlac" />
 
 </div>
 
