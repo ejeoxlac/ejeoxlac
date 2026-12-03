@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Ciudad 3D de contribuciones de ejeoxlac">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Ciudad 3D de contribuciones de ejeoxlac en el último año">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bg-live" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#14180a"/>
       <stop offset="55%" stop-color="#0c0f04"/>
       <stop offset="100%" stop-color="#080a03"/>
     </linearGradient>
-    <radialGradient id="glow" cx="62%" cy="48%" r="48%">
+    <radialGradient id="glow-live" cx="62%" cy="48%" r="48%">
       <stop offset="0%" stop-color="#D2F000" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0c0f04" stop-opacity="0"/>
     </radialGradient>
@@ -14,15 +14,15 @@
       text { font-family: "Segoe UI", Inter, Ubuntu, Helvetica, Arial, sans-serif; }
     </style>
   </defs>
-  <rect width="100%" height="100%" rx="28" fill="url(#bg)"/>
-  <rect width="100%" height="100%" rx="28" fill="url(#glow)"/>
+  <rect width="100%" height="100%" rx="28" fill="url(#bg-live)"/>
+  <rect width="100%" height="100%" rx="28" fill="url(#glow-live)"/>
 
   <g transform="translate(48, 58)" opacity="0">
     <animate attributeName="opacity" values="0;1" dur="1.2s" begin="0.2s" fill="freeze"/>
     <text fill="#D2F000" font-size="13" letter-spacing="2.4" font-weight="600">CIUDAD DE CONTRIBUCIONES</text>
-    <text y="78" fill="#F4FFB8" font-size="72" font-weight="800">688</text>
+    <text y="78" fill="#F4FFB8" font-size="72" font-weight="800">692</text>
     <text y="112" fill="#C9D86A" font-size="18">contribuciones en el último año</text>
-    <text y="148" fill="#E6F2A8" font-size="16">149 días activos</text>
+    <text y="148" fill="#E6F2A8" font-size="16">150 días activos</text>
     <text y="176" fill="#D2F000" font-size="16">Día más activo: 32</text>
   </g>
 
@@ -3698,11 +3698,11 @@
     </g>
 <g transform="translate(1023.60 495.58)">
       <g transform="scale(1,0)">
-        <animateTransform attributeName="transform" type="scale" values="1 0;1 1" begin="3.520s" dur="0.920s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+        <animateTransform attributeName="transform" type="scale" values="1 0;1 1" begin="3.520s" dur="1.031s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
         <g transform="translate(-1023.60 -495.58)">
-          <polygon points="1012.51,486.40 1023.60,492.78 1023.60,495.58 1012.51,489.20" fill="#222907" />
-          <polygon points="1034.69,486.40 1023.60,492.78 1023.60,495.58 1034.69,489.20" fill="#1c2105" />
-          <polygon points="1023.60,480.02 1034.69,486.40 1023.60,492.78 1012.51,486.40" fill="#2A3208" />
+          <polygon points="1012.51,470.89 1023.60,477.27 1023.60,495.58 1012.51,489.20" fill="#465400" />
+          <polygon points="1034.69,470.89 1023.60,477.27 1023.60,495.58 1034.69,489.20" fill="#384300" />
+          <polygon points="1023.60,464.51 1034.69,470.89 1023.60,477.27 1012.51,470.89" fill="#556600" />
         </g>
       </g>
     </g>

@@ -26,12 +26,14 @@ jobs:
       - name: Generate contribution city
         env:
           GH_USERNAME: ${{ github.repository_owner }}
+          # Cron: mapa vivo + año en curso. Manual/push: regenera todo el histórico.
+          CONTRIBUTION_CITY_MODE: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'push') && 'full' || 'daily' }}
         run: node scripts/generate-contribution-city.mjs
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib/profile-city.svg
+          git add profile-3d-contrib/profile-city.svg profile-3d-contrib/history
           if git commit -m "chore: update 3D contribution city"; then
             git push
           fi

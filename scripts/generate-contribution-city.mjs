@@ -2,8 +2,11 @@ import fs from "node:fs";
 import path from "node:path";
 
 const USERNAME = process.env.GH_USERNAME || process.env.GITHUB_REPOSITORY_OWNER || "ejeoxlac";
+const MODE = process.env.CONTRIBUTION_CITY_MODE === "daily" ? "daily" : "full";
 const OUT_DIR = path.resolve(process.cwd(), "profile-3d-contrib");
 const OUT_FILE = path.join(OUT_DIR, "profile-city.svg");
+const HISTORY_DIR = path.join(OUT_DIR, "history");
+const INDEX_PATH = path.join(HISTORY_DIR, "index.json");
 
 const BRAND = "#D2F000";
 
@@ -47,6 +50,18 @@ function startOfCalendar(today) {
   return start;
 }
 
+function sundayOnOrBefore(date) {
+  const start = new Date(date);
+  start.setUTCDate(start.getUTCDate() - start.getUTCDay());
+  return start;
+}
+
+function saturdayOnOrAfter(date) {
+  const end = new Date(date);
+  end.setUTCDate(end.getUTCDate() + (6 - end.getUTCDay()));
+  return end;
+}
+
 async function fetchContributions() {
   const res = await fetch(`https://github-contributions-api.jogruber.de/v4/${USERNAME}`);
   if (!res.ok) {
@@ -55,15 +70,14 @@ async function fetchContributions() {
   return res.json();
 }
 
-function lastYearDays(contributions) {
-  const today = new Date();
-  const start = startOfCalendar(today);
+function daysInRange(contributions, start, end, { onlyYear } = {}) {
   const byDate = new Map(contributions.map((day) => [day.date, day]));
   const days = [];
 
-  for (let cursor = new Date(start); cursor <= today; cursor.setUTCDate(cursor.getUTCDate() + 1)) {
+  for (let cursor = new Date(start); cursor <= end; cursor.setUTCDate(cursor.getUTCDate() + 1)) {
     const key = isoDate(cursor);
-    const entry = byDate.get(key) || { date: key, count: 0, level: 0 };
+    const inYear = onlyYear == null || cursor.getUTCFullYear() === onlyYear;
+    const entry = inYear ? byDate.get(key) || { date: key, count: 0, level: 0 } : { date: key, count: 0, level: 0 };
     const week = Math.floor((Date.parse(`${key}T00:00:00Z`) - start.getTime()) / 86400000 / 7);
     days.push({
       date: key,
@@ -75,6 +89,26 @@ function lastYearDays(contributions) {
   }
 
   return days;
+}
+
+function lastYearDays(contributions) {
+  const today = new Date();
+  return daysInRange(contributions, startOfCalendar(today), today);
+}
+
+function calendarYearDays(contributions, year) {
+  const jan1 = new Date(Date.UTC(year, 0, 1));
+  const dec31 = new Date(Date.UTC(year, 11, 31));
+  return daysInRange(contributions, sundayOnOrBefore(jan1), saturdayOnOrAfter(dec31), { onlyYear: year });
+}
+
+function statsFor(days) {
+  return {
+    total: days.reduce((sum, day) => sum + day.count, 0),
+    activeDays: days.filter((day) => day.count > 0).length,
+    busiest: days.reduce((max, day) => Math.max(max, day.count), 0),
+    weeks: days.length === 0 ? 0 : Math.max(...days.map((day) => day.week)) + 1,
+  };
 }
 
 function heightFor(count) {
@@ -127,26 +161,24 @@ function building(day, originX, originY) {
     </g>`;
 }
 
-function render(days) {
-  const total = days.reduce((sum, day) => sum + day.count, 0);
-  const active = days.filter((day) => day.count > 0).length;
-  const busiest = days.reduce((max, day) => Math.max(max, day.count), 0);
-  const weeks = Math.max(...days.map((day) => day.week)) + 1;
-
+function render(days, { id = "live", subtitle, caption, ariaLabel } = {}) {
+  const { total, activeDays, busiest, weeks } = statsFor(days);
   const originX = 390;
   const originY = 56;
   const sorted = [...days].sort((a, b) => a.week + a.day - (b.week + b.day));
   const buildings = sorted.map((day) => building(day, originX, originY)).join("\n");
+  const bgId = `bg-${id}`;
+  const glowId = `glow-${id}`;
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" role="img" aria-label="Ciudad 3D de contribuciones de ${USERNAME}">
+<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" role="img" aria-label="${ariaLabel || `Ciudad 3D de contribuciones de ${USERNAME}`}">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="${bgId}" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#14180a"/>
       <stop offset="55%" stop-color="#0c0f04"/>
       <stop offset="100%" stop-color="#080a03"/>
     </linearGradient>
-    <radialGradient id="glow" cx="62%" cy="48%" r="48%">
+    <radialGradient id="${glowId}" cx="62%" cy="48%" r="48%">
       <stop offset="0%" stop-color="${BRAND}" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0c0f04" stop-opacity="0"/>
     </radialGradient>
@@ -154,15 +186,15 @@ function render(days) {
       text { font-family: "Segoe UI", Inter, Ubuntu, Helvetica, Arial, sans-serif; }
     </style>
   </defs>
-  <rect width="100%" height="100%" rx="28" fill="url(#bg)"/>
-  <rect width="100%" height="100%" rx="28" fill="url(#glow)"/>
+  <rect width="100%" height="100%" rx="28" fill="url(#${bgId})"/>
+  <rect width="100%" height="100%" rx="28" fill="url(#${glowId})"/>
 
   <g transform="translate(48, 58)" opacity="0">
     <animate attributeName="opacity" values="0;1" dur="1.2s" begin="0.2s" fill="freeze"/>
     <text fill="${BRAND}" font-size="13" letter-spacing="2.4" font-weight="600">CIUDAD DE CONTRIBUCIONES</text>
     <text y="78" fill="#F4FFB8" font-size="72" font-weight="800">${total}</text>
-    <text y="112" fill="#C9D86A" font-size="18">contribuciones en el último año</text>
-    <text y="148" fill="#E6F2A8" font-size="16">${active} días activos</text>
+    <text y="112" fill="#C9D86A" font-size="18">${subtitle}</text>
+    <text y="148" fill="#E6F2A8" font-size="16">${activeDays} días activos</text>
     <text y="176" fill="${BRAND}" font-size="16">Día más activo: ${busiest}</text>
   </g>
 
@@ -171,18 +203,131 @@ function render(days) {
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" dur="1.1s" begin="4s" fill="freeze"/>
     <text x="48" y="470" fill="#F4FFB8" font-size="16" font-weight="700">@${USERNAME}</text>
-    <text x="48" y="492" fill="#8A9A3A" font-size="12">Vista 3D · ${weeks} semanas</text>
+    <text x="48" y="492" fill="#8A9A3A" font-size="12">${caption} · ${weeks} semanas</text>
   </g>
 </svg>
 `;
 }
 
+function writeSvg(filePath, days, options) {
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  const content = render(days, options);
+  const previous = fs.existsSync(filePath) ? fs.readFileSync(filePath, "utf8") : null;
+  const stats = statsFor(days);
+  if (previous === content) {
+    console.log(`Unchanged ${filePath}`);
+    return { changed: false, ...stats };
+  }
+  fs.writeFileSync(filePath, content, "utf8");
+  console.log(`Wrote ${filePath}`);
+  return { changed: true, ...stats };
+}
+
+function loadIndex() {
+  if (!fs.existsSync(INDEX_PATH)) return null;
+  return JSON.parse(fs.readFileSync(INDEX_PATH, "utf8"));
+}
+
+function indexPayloadWithoutGeneratedAt(index) {
+  if (!index) return null;
+  const { generatedAt, ...rest } = index;
+  return rest;
+}
+
+function availableYears(payload) {
+  const totals = payload.total || {};
+  const years = Object.keys(totals)
+    .map(Number)
+    .filter((year) => Number.isInteger(year) && totals[year] > 0)
+    .sort((a, b) => a - b);
+
+  if (years.length > 0) return years;
+
+  const fromDays = new Set((payload.contributions || []).map((day) => Number(day.date.slice(0, 4))));
+  return [...fromDays].sort((a, b) => a - b);
+}
+
 async function main() {
   const payload = await fetchContributions();
-  const days = lastYearDays(payload.contributions || []);
-  fs.mkdirSync(OUT_DIR, { recursive: true });
-  fs.writeFileSync(OUT_FILE, render(days), "utf8");
-  console.log(`Wrote ${OUT_FILE}`);
+  const contributions = payload.contributions || [];
+  const today = isoDate(new Date());
+  const currentYear = new Date().getUTCFullYear();
+  const previousIndex = loadIndex();
+
+  const liveDays = lastYearDays(contributions);
+  const liveResult = writeSvg(OUT_FILE, liveDays, {
+    id: "live",
+    subtitle: "contribuciones en el último año",
+    caption: "Vista 3D",
+    ariaLabel: `Ciudad 3D de contribuciones de ${USERNAME} en el último año`,
+  });
+  const { changed: liveChanged, ...liveStats } = liveResult;
+
+  const years = availableYears(payload);
+  const yearsToRender =
+    MODE === "full" ? years : years.filter((year) => year === currentYear);
+
+  const updatedYears = [];
+  let currentYearChanged = false;
+
+  for (const year of yearsToRender) {
+    const days = calendarYearDays(contributions, year);
+    const fileName = `${year}.svg`;
+    const result = writeSvg(path.join(HISTORY_DIR, fileName), days, {
+      id: String(year),
+      subtitle: `contribuciones en ${year}`,
+      caption: `Vista 3D · ${year}`,
+      ariaLabel: `Ciudad 3D de contribuciones de ${USERNAME} en ${year}`,
+    });
+    const { changed, ...stats } = result;
+    if (year === currentYear) currentYearChanged = changed;
+    updatedYears.push({
+      year,
+      src: `profile-3d-contrib/history/${fileName}`,
+      ...stats,
+    });
+  }
+
+  const frozenYears =
+    MODE === "daily"
+      ? (previousIndex?.years || []).filter((entry) => entry.year < currentYear)
+      : [];
+
+  const historyByYear = new Map();
+  for (const entry of frozenYears) historyByYear.set(entry.year, entry);
+  for (const entry of updatedYears) historyByYear.set(entry.year, entry);
+  const history = [...historyByYear.values()].sort((a, b) => a.year - b.year);
+
+  const indexBody = {
+    username: USERNAME,
+    live: {
+      src: "profile-3d-contrib/profile-city.svg",
+      label: "Último año",
+      ...liveStats,
+    },
+    years: history,
+  };
+
+  const contentChanged =
+    JSON.stringify(indexPayloadWithoutGeneratedAt(previousIndex)) !== JSON.stringify(indexBody);
+
+  const shouldWriteIndex =
+    MODE === "full" || !previousIndex || liveChanged || currentYearChanged || contentChanged;
+
+  if (shouldWriteIndex) {
+    const index = { generatedAt: today, ...indexBody };
+    fs.mkdirSync(HISTORY_DIR, { recursive: true });
+    fs.writeFileSync(INDEX_PATH, `${JSON.stringify(index, null, 2)}\n`, "utf8");
+    console.log(`Wrote ${INDEX_PATH}`);
+  } else {
+    console.log(`Unchanged ${INDEX_PATH}`);
+  }
+
+  if (MODE === "daily") {
+    console.log(`Mode: daily (live + ${currentYear}; años anteriores congelados)`);
+  } else {
+    console.log("Mode: full (todos los años)");
+  }
 }
 
 main().catch((error) => {

@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-12-03",
+  "username": "ejeoxlac",
+  "live": {
+    "src": "profile-3d-contrib/profile-city.svg",
+    "label": "Último año",
+    "total": 692,
+    "activeDays": 150,
+    "busiest": 32,
+    "weeks": 53
+  },
+  "years": [
+    {
+      "year": 2023,
+      "src": "profile-3d-contrib/history/2023.svg",
+      "total": 19,
+      "activeDays": 9,
+      "busiest": 8,
+      "weeks": 53
+    },
+    {
+      "year": 2024,
+      "src": "profile-3d-contrib/history/2024.svg",
+      "total": 95,
+      "activeDays": 52,
+      "busiest": 8,
+      "weeks": 53
+    },
+    {
+      "year": 2025,
+      "src": "profile-3d-contrib/history/2025.svg",
+      "total": 96,
+      "activeDays": 42,
+      "busiest": 7,
+      "weeks": 53
+    },
+    {
+      "year": 2026,
+      "src": "profile-3d-contrib/history/2026.svg",
+      "total": 677,
+      "activeDays": 143,
+      "busiest": 32,
+      "weeks": 53
+    }
+  ]
+}
