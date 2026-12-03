@@ -173,42 +173,33 @@
 
 ### 🔒 Privados
 
-<sub>Código cerrado por uso institucional o datos sensibles. Los detallo en el portafolio.</sub>
+<sub>Repositorio cerrado; algunos sitios siguen accesibles por URL.</sub>
 
 </div>
 
 <table border="0" width="100%" style="width:100%;table-layout:fixed;border-collapse:collapse;">
   <tr>
     <td align="left" width="50%" valign="top">
-      <b>🚚 SIGUM</b><br/>
-      Registro de camiones de agua por parroquia, con dashboard, ficha por unidad y descarga de código QR.<br/><br/>
+      <b>🌐 Ejeoxlac-Web</b><br/>
+      Código fuente del sitio personal: blog, directorio de recursos y estilo Technical Noir. El repo es privado; el sitio en producción es público.<br/><br/>
     </td>
     <td align="left" width="50%" valign="top">
-      <b>🏘️ SCCSC</b><br/>
-      Seguimiento de necesidades comunitarias en Cabimas, con roles (Alcalde, Coordinador, etc.). Pausado.<br/><br/>
+      <b>🏛️ WGG</b><br/>
+      Portal municipal reutilizable: noticias, gaceta oficial, gobierno y trámites (permisos, denuncias, becas).<br/><br/>
     </td>
   </tr>
   <tr>
     <td align="left" width="50%" valign="bottom">
-      <code>Next.js</code> • <code>Material UI</code> • <code>Recharts</code> • <code>NestJS</code>
+      <code>Astro</code> • <code>Tailwind CSS</code> • <code>TypeScript</code> • <code>Markdown</code>
       <img src="https://img.shields.io/badge/-%20-30363d.png?style=flat-square" width="100%" height="1" alt="" />
+      <a href="https://ejeoxlac.dev" target="_blank">
+        <img src="https://img.shields.io/badge/Sitio-En%20vivo-D2F000?style=flat-square" alt="Sitio" />
+      </a>
+      &nbsp;
       <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
     <td align="left" width="50%" valign="bottom">
-      <code>Next.js</code> • <code>Material UI</code> • <code>TypeScript</code> • <code>NestJS</code>
-      <img src="https://img.shields.io/badge/-%20-30363d.png?style=flat-square" width="100%" height="1" alt="" />
-      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="top">
-      <b>📜 PIRC</b><br/>
-      Registro civil de nacimientos, defunciones y reconocimientos, con actas en PDF. Pausado.<br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="50%" valign="bottom">
-      <code>Laravel</code> • <code>PHP</code> • <code>Livewire</code> • <code>Jetstream</code>
+      <code>Astro</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
       <img src="https://img.shields.io/badge/-%20-30363d.png?style=flat-square" width="100%" height="1" alt="" />
       <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
@@ -299,6 +290,28 @@
       <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
   </tr>
+  <tr>
+    <td align="left" width="50%" valign="top">
+      <b>🚚 SIGUM</b><br/>
+      Registro de camiones de agua por parroquia, con dashboard, ficha por unidad y descarga de código QR.<br/><br/>
+    </td>
+    <td align="left" width="50%" valign="top">
+      <b>🏘️ SCCSC</b><br/>
+      Seguimiento de necesidades comunitarias en Cabimas, con roles (Alcalde, Coordinador, etc.). Pausado.<br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" width="50%" valign="bottom">
+      <code>Next.js</code> • <code>Material UI</code> • <code>Recharts</code> • <code>NestJS</code>
+      <img src="https://img.shields.io/badge/-%20-30363d.png?style=flat-square" width="100%" height="1" alt="" />
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
+    </td>
+    <td align="left" width="50%" valign="bottom">
+      <code>Next.js</code> • <code>Material UI</code> • <code>TypeScript</code> • <code>NestJS</code>
+      <img src="https://img.shields.io/badge/-%20-30363d.png?style=flat-square" width="100%" height="1" alt="" />
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
+    </td>
+  </tr>
 </table>
 
 <div align="center">
@@ -306,6 +319,10 @@
 # 🤝 Colaboraciones
 
 <sub>Proyectos de terceros en los que he aportado código o correcciones.</sub>
+
+### 🌐 Públicos
+
+<sub>Repositorios de terceros disponibles para ver y clonar.</sub>
 
 </div>
 
@@ -346,6 +363,39 @@
       <a href="https://github.com/Ejeoxlac/registro_medico" target="_blank">
         <img src="https://img.shields.io/badge/Fork-Mi%20fork-6b7280?style=flat-square&logo=github&logoColor=white" alt="Fork" />
       </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+### 🔒 Privados
+
+<sub>Forks de repos cerrados en los que colaboré.</sub>
+
+</div>
+
+<table border="0" width="100%" style="width:100%;table-layout:fixed;border-collapse:collapse;">
+  <tr>
+    <td align="left" width="50%" valign="top">
+      <b>📜 PIRC</b><br/>
+      Registro civil de nacimientos, defunciones y reconocimientos, con actas en PDF. Colaboré en mejoras y finalización (fork de OsmarRosales/PIRC). Pausado.<br/><br/>
+    </td>
+    <td align="left" width="50%" valign="top">
+      <b>💻 mrtech2</b><br/>
+      Colaboré en este proyecto PHP (fork de A-snox/mrtech2).<br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" width="50%" valign="bottom">
+      <code>Laravel</code> • <code>PHP</code> • <code>Livewire</code> • <code>Jetstream</code>
+      <img src="https://img.shields.io/badge/-%20-30363d.png?style=flat-square" width="100%" height="1" alt="" />
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
+    </td>
+    <td align="left" width="50%" valign="bottom">
+      <code>PHP</code>
+      <img src="https://img.shields.io/badge/-%20-30363d.png?style=flat-square" width="100%" height="1" alt="" />
+      <img src="https://img.shields.io/badge/Privado-Código%20cerrado-6b7280?style=flat-square&logo=github&logoColor=white" alt="Privado" />
     </td>
   </tr>
 </table>
