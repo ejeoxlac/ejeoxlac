@@ -20,9 +20,9 @@
   <g transform="translate(48, 58)" opacity="0">
     <animate attributeName="opacity" values="0;1" dur="1.2s" begin="0.2s" fill="freeze"/>
     <text fill="#D2F000" font-size="13" letter-spacing="2.4" font-weight="600">CIUDAD DE CONTRIBUCIONES</text>
-    <text y="78" fill="#F4FFB8" font-size="72" font-weight="800">693</text>
+    <text y="78" fill="#F4FFB8" font-size="72" font-weight="800">695</text>
     <text y="112" fill="#C9D86A" font-size="18">contribuciones en el último año</text>
-    <text y="148" fill="#E6F2A8" font-size="16">150 días activos</text>
+    <text y="148" fill="#E6F2A8" font-size="16">152 días activos</text>
     <text y="176" fill="#D2F000" font-size="16">Día más activo: 32</text>
   </g>
 
@@ -3718,11 +3718,21 @@
     </g>
 <g transform="translate(1010.40 503.18)">
       <g transform="scale(1,0)">
-        <animateTransform attributeName="transform" type="scale" values="1 0;1 1" begin="3.555s" dur="0.920s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+        <animateTransform attributeName="transform" type="scale" values="1 0;1 1" begin="3.555s" dur="0.961s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
         <g transform="translate(-1010.40 -503.18)">
-          <polygon points="999.31,494.00 1010.40,500.38 1010.40,503.18 999.31,496.80" fill="#222907" />
-          <polygon points="1021.49,494.00 1010.40,500.38 1010.40,503.18 1021.49,496.80" fill="#1c2105" />
-          <polygon points="1010.40,487.62 1021.49,494.00 1010.40,500.38 999.31,494.00" fill="#2A3208" />
+          <polygon points="999.31,488.32 1010.40,494.70 1010.40,503.18 999.31,496.80" fill="#465400" />
+          <polygon points="1021.49,488.32 1010.40,494.70 1010.40,503.18 1021.49,496.80" fill="#384300" />
+          <polygon points="1010.40,481.94 1021.49,488.32 1010.40,494.70 999.31,488.32" fill="#556600" />
+        </g>
+      </g>
+    </g>
+<g transform="translate(997.20 510.78)">
+      <g transform="scale(1,0)">
+        <animateTransform attributeName="transform" type="scale" values="1 0;1 1" begin="3.590s" dur="0.961s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+        <g transform="translate(-997.20 -510.78)">
+          <polygon points="986.11,495.92 997.20,502.30 997.20,510.78 986.11,504.40" fill="#465400" />
+          <polygon points="1008.29,495.92 997.20,502.30 997.20,510.78 1008.29,504.40" fill="#384300" />
+          <polygon points="997.20,489.54 1008.29,495.92 997.20,502.30 986.11,495.92" fill="#556600" />
         </g>
       </g>
     </g></g>
