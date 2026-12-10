@@ -20,9 +20,9 @@
   <g transform="translate(48, 58)" opacity="0">
     <animate attributeName="opacity" values="0;1" dur="1.2s" begin="0.2s" fill="freeze"/>
     <text fill="#D2F000" font-size="13" letter-spacing="2.4" font-weight="600">CIUDAD DE CONTRIBUCIONES</text>
-    <text y="78" fill="#F4FFB8" font-size="72" font-weight="800">684</text>
+    <text y="78" fill="#F4FFB8" font-size="72" font-weight="800">691</text>
     <text y="112" fill="#C9D86A" font-size="18">contribuciones en 2026</text>
-    <text y="148" fill="#E6F2A8" font-size="16">147 días activos</text>
+    <text y="148" fill="#E6F2A8" font-size="16">148 días activos</text>
     <text y="176" fill="#D2F000" font-size="16">Día más activo: 32</text>
   </g>
 
@@ -3548,11 +3548,11 @@
     </g>
 <g transform="translate(984.00 472.78)">
       <g transform="scale(1,0)">
-        <animateTransform attributeName="transform" type="scale" values="1 0;1 1" begin="3.325s" dur="0.920s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+        <animateTransform attributeName="transform" type="scale" values="1 0;1 1" begin="3.325s" dur="1.096s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
         <g transform="translate(-984.00 -472.78)">
-          <polygon points="972.91,463.60 984.00,469.98 984.00,472.78 972.91,466.40" fill="#222907" />
-          <polygon points="995.09,463.60 984.00,469.98 984.00,472.78 995.09,466.40" fill="#1c2105" />
-          <polygon points="984.00,457.22 995.09,463.60 984.00,469.98 972.91,463.60" fill="#2A3208" />
+          <polygon points="972.91,439.01 984.00,445.40 984.00,472.78 972.91,466.40" fill="#465400" />
+          <polygon points="995.09,439.01 984.00,445.40 984.00,472.78 995.09,466.40" fill="#384300" />
+          <polygon points="984.00,432.63 995.09,439.01 984.00,445.40 972.91,439.01" fill="#556600" />
         </g>
       </g>
     </g>
