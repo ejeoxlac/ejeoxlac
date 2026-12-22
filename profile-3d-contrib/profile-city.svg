@@ -3626,6 +3626,16 @@
         </g>
       </g>
     </g>
+<g transform="translate(1050.00 480.38)">
+      <g transform="scale(1,0)">
+        <animateTransform attributeName="transform" type="scale" values="1 0;1 1" begin="3.450s" dur="0.920s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
+        <g transform="translate(-1050.00 -480.38)">
+          <polygon points="1038.91,471.20 1050.00,477.58 1050.00,480.38 1038.91,474.00" fill="#222907" />
+          <polygon points="1061.09,471.20 1050.00,477.58 1050.00,480.38 1061.09,474.00" fill="#1c2105" />
+          <polygon points="1050.00,464.82 1061.09,471.20 1050.00,477.58 1038.91,471.20" fill="#2A3208" />
+        </g>
+      </g>
+    </g>
 <g transform="translate(957.60 487.98)">
       <g transform="scale(1,0)">
         <animateTransform attributeName="transform" type="scale" values="1 0;1 1" begin="3.395s" dur="0.961s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 1 0.3 1"/>
