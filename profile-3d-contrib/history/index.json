@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "username": "ejeoxlac",
   "live": {
     "src": "profile-3d-contrib/profile-city.svg",
     "label": "Último año",
-    "total": 701,
-    "activeDays": 154,
+    "total": 697,
+    "activeDays": 152,
     "busiest": 32,
     "weeks": 53
   },
